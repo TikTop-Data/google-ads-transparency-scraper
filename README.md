@@ -59,11 +59,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to track a competitor's Google ads](docs/how-to-track-a-competitors-google-ads.md): Track the ads a competitor runs on Google, with the format, the dates it was first and last shown and the landing page. A watch returns only ads you have not seen before.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-track-a-competitors-google-ads.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
