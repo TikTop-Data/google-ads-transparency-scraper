@@ -23,9 +23,9 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 ```json
 {
   "advertisers": [
-    "shopify.com"
+    "nike.com"
   ],
-  "maxItems": 20
+  "maxItems": 10
 }
 ```
 
@@ -35,7 +35,7 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 curl -X POST "https://api.apify.com/v2/acts/redfoxscout~google-ads-transparency-scraper/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"advertisers": ["shopify.com"], "maxItems": 20}'
+  -d '{"advertisers": ["nike.com"], "maxItems": 10}'
 ```
 
 The call waits for the run to finish and returns the rows as JSON. For long runs start the Actor with `/runs` instead and read the dataset afterwards.
