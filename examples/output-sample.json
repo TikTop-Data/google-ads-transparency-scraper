@@ -1,0 +1,150 @@
+[
+  {
+    "advertiserId": "AR16735076323512287233",
+    "advertiserName": "Nike, Inc.",
+    "creativeId": "CR01211230049336819713",
+    "format": "text",
+    "firstShown": "2022-11-30",
+    "lastShown": "2026-12-09",
+    "daysRunning": 1471,
+    "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7317620123898076406",
+    "previewUrl": null,
+    "adUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233/creative/CR01211230049336819713",
+    "landingDomain": "nike.com",
+    "resultType": "ad",
+    "matchedAdvertiser": null,
+    "region": "anywhere",
+    "isNew": null,
+    "variationCount": 6,
+    "variationUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/7317620123898076406",
+      "https://tpc.googlesyndication.com/archive/simgad/6524387081363985991",
+      "https://tpc.googlesyndication.com/archive/simgad/17233875339356693009",
+      "https://tpc.googlesyndication.com/archive/simgad/17381419556265428009",
+      "https://tpc.googlesyndication.com/archive/simgad/6524387081363985991",
+      "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=9975158271&creativeId=638402968040&uiFeatures=12&adGroupId=124593725723&assets=%3DH4sIAAAAAAAAAJNi59jS8-7YHyYAq4QF5gkAAAA&allowedVariations=39&sig=ACiVB_yrbg_3DHr2RuF_SnfwQ5JokJsvtQ&htmlParentId=fletch-render-6399775606028842591&responseCallback=fletchCallback6399775606028842591"
+    ],
+    "regionsShown": [
+      {
+        "regionId": 2840,
+        "countryCode": "US",
+        "firstShown": null,
+        "lastShown": "2026-12-09"
+      }
+    ],
+    "width": 348,
+    "height": 305,
+    "variations": [
+      {
+        "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7317620123898076406",
+        "width": 348,
+        "height": 305
+      },
+      {
+        "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/6524387081363985991",
+        "width": 348,
+        "height": 204
+      },
+      {
+        "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/17233875339356693009",
+        "width": 364,
+        "height": 358
+      },
+      {
+        "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/17381419556265428009",
+        "width": 364,
+        "height": 385
+      },
+      {
+        "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/6524387081363985991",
+        "width": 348,
+        "height": 204
+      },
+      {
+        "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=9975158271&creativeId=638402968040&uiFeatures=12&adGroupId=124593725723&assets=%3DH4sIAAAAAAAAAJNi59jS8-7YHyYAq4QF5gkAAAA&allowedVariations=39&sig=ACiVB_yrbg_3DHr2RuF_SnfwQ5JokJsvtQ&htmlParentId=fletch-render-6399775606028842591&responseCallback=fletchCallback6399775606028842591"
+      }
+    ],
+    "searchQuery": "nike.com"
+  },
+  {
+    "advertiserId": "AR18378488041124659201",
+    "advertiserName": "Nike Retail BV",
+    "creativeId": "CR12920485013442527233",
+    "format": "image",
+    "firstShown": "2026-12-07",
+    "lastShown": "2026-12-09",
+    "daysRunning": 3,
+    "imageUrl": null,
+    "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=9151524834&creativeId=833531357487&uiFeatures=12,54&adGroupId=203040102136&itemIds=7035908495948273663&sig=ACiVB_zM4cud1ZYb_j2s9c4Zc7xk4UmyEA&htmlParentId=fletch-render-8633264363790773183&responseCallback=fletchCallback8633264363790773183",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR12920485013442527233",
+    "landingDomain": "nike.com",
+    "resultType": "ad",
+    "matchedAdvertiser": null,
+    "region": "anywhere",
+    "isNew": null,
+    "variationCount": 1,
+    "variationUrls": [
+      "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=9151524834&creativeId=833531357487&uiFeatures=12&adGroupId=203040102136&itemIds=7035908495948273663&sig=ACiVB_zM4cud1ZYb_j2s9c4Zc7xk4UmyEA&htmlParentId=fletch-render-18178622240959603282&responseCallback=fletchCallback18178622240959603282"
+    ],
+    "regionsShown": [
+      {
+        "regionId": 2528,
+        "countryCode": "NL",
+        "firstShown": "2026-12-07",
+        "lastShown": "2026-12-09"
+      }
+    ],
+    "width": 300,
+    "height": 250,
+    "destinationUrl": "https://www.nike.com/nl/t/tech-fleece-windrunner-herenjack-met-rits-over-de-hele-lengte-en-accenten-met-reflecterend-design-o75J4ImH/IZ8071-438?nikegos=true",
+    "variations": [
+      {
+        "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=9151524834&creativeId=833531357487&uiFeatures=12&adGroupId=203040102136&itemIds=7035908495948273663&sig=ACiVB_zM4cud1ZYb_j2s9c4Zc7xk4UmyEA&htmlParentId=fletch-render-18178622240959603282&responseCallback=fletchCallback18178622240959603282",
+        "width": 300,
+        "height": 250
+      }
+    ],
+    "searchQuery": "nike.com"
+  },
+  {
+    "advertiserId": "AR18378488041124659201",
+    "advertiserName": "Nike Retail BV",
+    "creativeId": "CR05673657278394269697",
+    "format": "text",
+    "firstShown": "2025-10-24",
+    "lastShown": "2026-12-09",
+    "daysRunning": 412,
+    "imageUrl": null,
+    "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=1599341237&creativeId=780231530106&uiFeatures=12,54&adGroupId=185727913645&assets=%3DH4sIAAAAAAAAAONS5OLk-LnnwPQXPAKMXJwcCxe9-_COR4CZi5PjD1RUip3jzdzv6_dySrFztL-_tPkZjxQ7x6-Pi14-4ZBi52hbfPMtWKpp16-f85ml2DkWP1lw9QwTAHKHW1hZAAAA&allowedVariations=39&sig=ACiVB_x8D19PAmg2b4mHVPGaVyC54kJNLg&htmlParentId=fletch-render-392771932653175685&responseCallback=fletchCallback392771932…",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR05673657278394269697",
+    "landingDomain": "nike.com",
+    "resultType": "ad",
+    "matchedAdvertiser": null,
+    "region": "anywhere",
+    "isNew": null,
+    "variationCount": 1,
+    "variationUrls": [
+      "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=1599341237&creativeId=780231530106&uiFeatures=12&adGroupId=185727913645&assets=%3DH4sIAAAAAAAAAONS5OLk-LnnwPQXPAKMXJwcCxe9-_COR4CZi5PjD1RUip3jzdzv6_dySrFztL-_tPkZjxQ7x6-Pi14-4ZBi52hbfPMtWKpp16-f85ml2DkWP1lw9QwTAHKHW1hZAAAA&allowedVariations=39&sig=ACiVB_x8D19PAmg2b4mHVPGaVyC54kJNLg&htmlParentId=fletch-render-293029199280127895&responseCallback=fletchCallback293029199280127895"
+    ],
+    "regionsShown": [
+      {
+        "regionId": 2276,
+        "countryCode": "DE",
+        "firstShown": "2025-10-23",
+        "lastShown": "2026-12-09"
+      },
+      {
+        "regionId": 2040,
+        "countryCode": null,
+        "firstShown": "2025-10-25",
+        "lastShown": "2026-12-03"
+      }
+    ],
+    "variations": [
+      {
+        "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=1599341237&creativeId=780231530106&uiFeatures=12&adGroupId=185727913645&assets=%3DH4sIAAAAAAAAAONS5OLk-LnnwPQXPAKMXJwcCxe9-_COR4CZi5PjD1RUip3jzdzv6_dySrFztL-_tPkZjxQ7x6-Pi14-4ZBi52hbfPMtWKpp16-f85ml2DkWP1lw9QwTAHKHW1hZAAAA&allowedVariations=39&sig=ACiVB_x8D19PAmg2b4mHVPGaVyC54kJNLg&htmlParentId=fletch-render-293029199280127895&responseCallback=fletchCallback293029199280127895"
+      }
+    ],
+    "searchQuery": "nike.com"
+  }
+]
