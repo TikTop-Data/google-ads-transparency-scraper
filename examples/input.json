@@ -2,5 +2,6 @@
   "advertisers": [
     "nike.com"
   ],
-  "maxItems": 10
+  "maxItems": 10,
+  "includeDetails": true
 }
