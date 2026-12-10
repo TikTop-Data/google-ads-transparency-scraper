@@ -4,7 +4,7 @@ Google Ads Transparency Scraper is an Apify Actor that returns every Google ad a
 
 **Price: $1.50 per 1,000 results.** Duplicates and failed searches are free. Apify's free plan ($5 monthly credit) covers about 3,300 results a month.
 
-The Actor runs on Apify: [Google Ads Transparency Scraper on the Apify Store](https://apify.com/redfoxscout/google-ads-transparency-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Google Ads Transparency Scraper on the Apify Store](https://apify.com/redfoxscout/google-ads-transparency-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [new-google-ads-from-competitor-weekly](https://apify.com/redfoxscout/google-ads-transparency-scraper/examples/new-google-ads-from-competitor-weekly).
 
 ## Sample rows
 
